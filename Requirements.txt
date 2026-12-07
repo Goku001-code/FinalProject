@@ -1,0 +1,21 @@
+# Deepfake face detection with a pre-trained Hugging Face Vision Transformer
+# Python 3.10 or newer is recommended.
+#
+# Versions are not pinned because the results were produced in Google Colab, which
+# already ships these libraries. To pin them, run `pip freeze` inside your Colab
+# session and copy the versions of the packages below.
+numpy
+pandas
+pyarrow
+fsspec
+matplotlib
+pillow
+torch
+transformers
+huggingface_hub
+safetensors
+scikit-learn
+scipy
+
+# Only needed to run the notebook outside Colab:
+jupyter
