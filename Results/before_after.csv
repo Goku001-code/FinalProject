@@ -1,0 +1,3 @@
+Model,Test images,ROC-AUC,Balanced accuracy (%),Accuracy (%),Fake precision (%),Fake recall (%),Fake F1 (%),False alarms,Missed fakes
+Original,292,0.995573346,96.15493289,96.23287671,97.01492537,94.89051095,95.94095941,4,7
+Fine-tuned,292,0.996279727,96.5198964,96.57534247,97.03703704,95.62043796,96.32352941,4,6
